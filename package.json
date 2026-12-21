@@ -1,0 +1,30 @@
+{
+  "name": "new-york-state-patrol",
+  "version": "1.0.0",
+  "description": "disc bot",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dambie32-eng/New-York-State-Patrol.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dambie32-eng/New-York-State-Patrol/issues"
+  },
+  "homepage": "https://github.com/dambie32-eng/New-York-State-Patrol#readme",
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
+    "grok-sdk": "^0.0.1-security",
+    "groq-sdk": "^1.6.0",
+    "scripts": "^0.1.0",
+    "sqlite3": "^6.0.1"
+  }
+}
